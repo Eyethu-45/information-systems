@@ -1,0 +1,5 @@
+CREATE TABLE Patient (
+    PatientID INT AUTO_INCREMENT PRIMARY KEY,
+    PatientName VARCHAR(100) NOT NULL,
+    PatientNumber VARCHAR(20) NOT NULL
+)
