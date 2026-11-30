@@ -1,0 +1,13 @@
+BEGIN
+    SELECT
+        a.AppointmentTime,
+        a.AppointmentDuration,
+        SUBSTRING_INDEX(d.DoctorName, ' ', 1) AS DoctorFirstName,
+        SUBSTRING_INDEX(d.DoctorName, ' ', -1) AS DoctorSurname,
+        SUBSTRING_INDEX(p.PatientName, ' ', 1) AS PatientFirstName,
+        SUBSTRING_INDEX(p.PatientName, ' ', -1) AS PatientSurname
+    FROM Appointment a
+    JOIN Doctor d ON a.DoctorID = d.DoctorID
+    JOIN Patient p ON a.PatientID = p.PatientID
+    WHERE a.AppointmentDate = p_AppointmentDate
+    ORDER BY a.AppointmentTime ASC;
