@@ -1,0 +1,12 @@
+CREATE TABLE Appointment (
+    AppointmentID INT AUTO_INCREMENT PRIMARY KEY,
+    AppointmentDate DATE NOT NULL,
+    AppointmentTime TIME NOT NULL,
+    AppointmentDuration INT NOT NULL,
+    DoctorID INT NOT NULL,
+    PatientID INT NOT NULL,
+    CONSTRAINT fk_appointment_patient
+        FOREIGN KEY (PatientID) REFERENCES Patient(PatientID),
+    CONSTRAINT fk_appointment_doctor
+        FOREIGN KEY (DoctorID) REFERENCES Doctor(DoctorID)
+)
