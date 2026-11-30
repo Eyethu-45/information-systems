@@ -1,0 +1,8 @@
+SELECT
+    SUBSTRING_INDEX(p.PatientName, ' ', 1) AS FirstName,
+    SUBSTRING_INDEX(p.PatientName, ' ', -1) AS Surname,
+    COUNT(a.AppointmentID) AS TotalAppointments
+FROM Patient p
+LEFT JOIN Appointment a ON p.PatientID = a.PatientID
+GROUP BY p.PatientID, p.PatientName
+ORDER BY TotalAppointments DESC;
