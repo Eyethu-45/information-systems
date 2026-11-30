@@ -1,0 +1,10 @@
+SELECT
+    AppointmentID,
+    AppointmentDate,
+    AppointmentTime,
+    AppointmentDuration,
+    DoctorID,
+    PatientID
+FROM Appointment
+WHERE AppointmentDate BETWEEN '2026-01-16' AND '2026-01-20'
+ORDER BY AppointmentDate ASC, AppointmentTime ASC;
