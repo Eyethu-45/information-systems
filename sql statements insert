@@ -1,0 +1,14 @@
+INSERT INTO Patient (PatientID, PatientName, PatientNumber) VALUES
+(1, 'Debbie Theart', '123456'),
+(2, 'Thomas Duncan', '654321');
+
+INSERT INTO Doctor (DoctorID, DoctorName) VALUES
+(1, 'Zintle Nukani'),
+(2, 'Ravi Maharaj');
+
+INSERT INTO Appointment (AppointmentID, AppointmentDate, AppointmentTime, AppointmentDuration, DoctorID, PatientID) VALUES
+(1, '2026-01-15', '09:00:00', 180, 2, 1),
+(2, '2026-01-18', '15:00:00', 240, 2, 2),
+(3, '2026-01-20', '10:00:00', 180, 1, 1),
+(4, '2026-01-21', '11:00:00', 180, 2, 1);
+
